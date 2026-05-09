@@ -1,0 +1,98 @@
+{
+  "1gram_laplace_wikipedia": {
+    "perplexity": 9726.610044032584,
+    "time": 0.05452609062194824
+  },
+  "1gram_good_turing_wikipedia": {
+    "perplexity": 162564.90317744028,
+    "time": 0.05824685096740723
+  },
+  "1gram_laplace_financial": {
+    "perplexity": 12019.437346607336,
+    "time": 0.002371072769165039
+  },
+  "1gram_good_turing_financial": {
+    "perplexity": 95258.27497602491,
+    "time": 0.002521038055419922
+  },
+  "1gram_laplace_arxiv": {
+    "perplexity": 49921.629347952105,
+    "time": 0.0033960342407226562
+  },
+  "1gram_good_turing_arxiv": {
+    "perplexity": 4664636.444182407,
+    "time": 0.0034837722778320312
+  },
+  "1gram_laplace_validation": {
+    "perplexity": 8619.74025762239,
+    "time": 0.051104068756103516
+  },
+  "1gram_good_turing_validation": {
+    "perplexity": 93373.10040528263,
+    "time": 0.054097890853881836
+  },
+  "2gram_laplace_wikipedia": {
+    "perplexity": 2659.1818180762157,
+    "time": 0.07504510879516602
+  },
+  "2gram_good_turing_wikipedia": {
+    "perplexity": 232522573.493806,
+    "time": 0.06803584098815918
+  },
+  "2gram_laplace_financial": {
+    "perplexity": 4881.216463783862,
+    "time": 0.003072977066040039
+  },
+  "2gram_good_turing_financial": {
+    "perplexity": 1108459931.0712092,
+    "time": 0.0026769638061523438
+  },
+  "2gram_laplace_arxiv": {
+    "perplexity": 6112.983837372436,
+    "time": 0.0041790008544921875
+  },
+  "2gram_good_turing_arxiv": {
+    "perplexity": 3352211266.373152,
+    "time": 0.003609895706176758
+  },
+  "2gram_laplace_validation": {
+    "perplexity": 2465.972903263458,
+    "time": 0.06775403022766113
+  },
+  "2gram_good_turing_validation": {
+    "perplexity": 234465888.11107048,
+    "time": 0.06551408767700195
+  },
+  "3gram_laplace_wikipedia": {
+    "perplexity": 793.743295911601,
+    "time": 0.06702399253845215
+  },
+  "3gram_good_turing_wikipedia": {
+    "perplexity": 4735218821.5967245,
+    "time": 0.05606698989868164
+  },
+  "3gram_laplace_financial": {
+    "perplexity": 1029.2108515036746,
+    "time": 0.002796649932861328
+  },
+  "3gram_good_turing_financial": {
+    "perplexity": 7755941353.991115,
+    "time": 0.0023212432861328125
+  },
+  "3gram_laplace_arxiv": {
+    "perplexity": 994.9951425028391,
+    "time": 0.0038650035858154297
+  },
+  "3gram_good_turing_arxiv": {
+    "perplexity": 8840083747.765345,
+    "time": 0.003202199935913086
+  },
+  "3gram_laplace_validation": {
+    "perplexity": 755.8999494469198,
+    "time": 0.05955791473388672
+  },
+  "3gram_good_turing_validation": {
+    "perplexity": 4344804961.3801775,
+    "time": 0.051362037658691406
+  }
+}
